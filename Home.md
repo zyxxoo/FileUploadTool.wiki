@@ -5,8 +5,11 @@
 config 指定一个配置文件，配置案例:
 
 #config.properties
+
 server.port=9090 #服务端绑定端口
 server.store_path=D:\ #接收文件保存的路径
+
+
 2. 启动
 执行 java -classpath {jarName} com.blueware.service.Main --config=config.properties
 
