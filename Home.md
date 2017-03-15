@@ -11,11 +11,11 @@ config 指定一个配置文件，配置案例:
 
 
 2. 启动
-执行 java -classpath {jarName} com.blueware.service.Main --config=config.properties
+     java -classpath {jarName} com.blueware.service.Main --config=config.properties
 
 客户端
 1. 启动
-执行 java -classpath {jarName} com.blueware.client.Main -h=127.0.0.1:9090 -f=D:\xx.mp3
+     java -classpath {jarName} com.blueware.client.Main -h=127.0.0.1:9090 -f=D:\xx.mp3
 
 参数解释
 -h 指定服务器地址和端口
