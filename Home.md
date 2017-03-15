@@ -1,5 +1,3 @@
-Welcome to the FileUploadTool wiki!
-
 将 项目打成 jar 包，这里用{jarName}代表 jar 包名称
 
 服务端
