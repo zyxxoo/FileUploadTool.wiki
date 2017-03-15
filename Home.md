@@ -1,6 +1,6 @@
 将 项目打成 jar 包，这里用{jarName}代表 jar 包名称
 
-服务端
+# 服务端
 1. 配置文件
 config 指定一个配置文件，配置案例:
 
@@ -10,12 +10,12 @@ config 指定一个配置文件，配置案例:
      server.store_path=D:\ #接收文件保存的路径
 
 
-# 启动
+### 启动
 
      java -classpath {jarName} com.blueware.service.Main --config=config.properties
 
-客户端
-# 启动
+# 客户端
+### 启动
 
      java -classpath {jarName} com.blueware.client.Main -h=127.0.0.1:9090 -f=D:\xx.mp3
 
